@@ -1,0 +1,40 @@
+ONS AI Office — ドット絵のオフィス画面　ライセンス表示（THIRD_PARTY_NOTICES）
+
+このページの絵（ドット定義）・HTML・CSS・JavaScript は株式会社ONE NEXT STEP のオリジナルです。
+他人の画像・素材は使っていません。
+
+このページは、パスワードによる暗号化に次のソフトウェアを使っています。
+暗号化されたページ（index.html）には、StatiCrypt のパスワード入力画面と復号用のコードが含まれます。
+
+------------------------------------------------------------------------
+StatiCrypt 3.5.4
+https://github.com/robinmoisson/staticrypt
+
+MIT License
+
+Copyright (c) 2017 Robin Moisson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------
+Font Awesome Free 6.5.2（StatiCrypt のパスワード入力画面にある「表示／非表示」のアイコン）
+https://fontawesome.com/license/free
+Icons: CC BY 4.0 License (https://creativecommons.org/licenses/by/4.0/)
+Copyright 2024 Fonticons, Inc.
+（アイコンの SVG の中にも作者表示がそのまま残っています）
